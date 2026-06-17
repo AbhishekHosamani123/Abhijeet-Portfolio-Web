@@ -1,0 +1,6 @@
+{
+  "name": "Venture Past Our Sky",
+  "description": "An elegant space exploration and deep-space voyage landing page with responsive bento layouts, fluid liquid-glass components, and immersive entry animations.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
